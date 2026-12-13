@@ -61,7 +61,6 @@ class Arena:
 
 
     def play(self, command):
-        # False si l'action est impossible (pas de potion...) -> les monstres ne jouent pas
         if self.phase != "combat":
             return False
         hero = self.hero
